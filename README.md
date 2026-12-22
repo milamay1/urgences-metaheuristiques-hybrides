@@ -34,8 +34,7 @@ Gain sur l’objectif par rapport à FCFS :
 ## Contenu
 
 - `ProjetMH_AG_SA_RF.ipynb` : notebook principal
-- `projet/donnees/` : données et scripts de préparation
-
+-  Fichiers `.csv` et `.py` : données et scripts de préparation
 ## Exécution
 
 ```bash
